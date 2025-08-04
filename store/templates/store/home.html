@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bookstore</title>
+</head>
+<body>
+    <h1>All Books</h1>
+    <ul>
+        {% for book in books %}
+            <li>
+                <strong>{{ book.title }}</strong> - ₹{{ book.price }}<br>
+                Author: <a href="{% url 'author_books' book.author.id %}">{{ book.author.name }}</a><br>
+                Categories:
+                {% for category in book.categories.all %}
+                    <a href="{% url 'category_books' category.id %}">{{ category.name }}</a>{% if not forloop.last %}, {% endif %}
+                {% endfor %}
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
