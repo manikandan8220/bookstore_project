@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-a6u7l)u5ei!z1kdjhd^u_m0ln^#5te)3zdtq=%#t5c-&u+thg^
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['bookstore-project-1-oy76.onrender.com', 'localhost', '127.0.0.1']
+ALLOWED_HOSTS = ['bookstore-project-2-ptoc.onrender.com', 'localhost', '127.0.0.1']
 
 # Application definition
 
